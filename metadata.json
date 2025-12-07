@@ -1,0 +1,5 @@
+{
+  "name": "FlipAI - The Ultimate Resale Simulator",
+  "description": "A realistic market flipping simulation where users buy, fix, and sell items like guitars and espresso machines. Features an AI Agent powered by Gemini to assist with market analysis, negotiation, and listing optimization.",
+  "requestFramePermissions": []
+}
